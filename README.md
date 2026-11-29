@@ -26,7 +26,7 @@ Una vez cumplidos esos requisitos, se pueden seguir estos pasos:
 **1. Descargar el proyecto**
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/Karactus/conversion-monedas.git
 ```
 
 **2. Entrar a la carpeta del proyecto**
